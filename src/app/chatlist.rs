@@ -664,7 +664,11 @@ impl App {
             self.folder_tabs(ui, tabs);
             list_top = tabs.bottom() + 8.0;
         }
-        let list_rect = Rect::from_min_max(pos2(inner.left() - 6.0, list_top), pos2(inner.right() + 6.0, inner.bottom()));
+        // Small, quiet fork credit in the sidebar footer; keep it outside the scrolling list.
+        let credit = "Fork by bezonov × ChatGPT";
+        let credit_pos = pos2(inner.left() + 6.0, inner.bottom() - 2.0);
+        ui.painter().text(credit_pos, Align2::LEFT_BOTTOM, credit, FontId::proportional(10.5), ink_dim().gamma_multiply(0.72));
+        let list_rect = Rect::from_min_max(pos2(inner.left() - 6.0, list_top), pos2(inner.right() + 6.0, inner.bottom() - 22.0));
         if self.search_tabs.tab != searchtabs::Tab::Chats {
             self.search_tab_view(ui, list_rect);
             return;

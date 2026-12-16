@@ -1,4 +1,4 @@
-# Build and tests on Linux, Windows and macOS for every push and pull request.
+# Build and tests on Linux, Windows and macOS for every push, pull request, or manual dispatch.
 # No secrets here: without GLASSGRAM_API_ID / GLASSGRAM_API_HASH build.rs makes a build that asks for
 # the keys at sign-in, which is all the tests need, and pull requests from forks can't read secrets anyway.
 
@@ -7,6 +7,8 @@ name: CI
 on:
   push:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
 
 permissions:
   contents: read

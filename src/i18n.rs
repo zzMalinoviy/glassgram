@@ -23,7 +23,10 @@ mod plural;
 pub use plural::{Category, plural_category};
 
 /// Localisation files built into the binary: (code, JSON).
-const BUILTIN: &[(&str, &str)] = &[("de", include_str!("../locales/de.json"))];
+const BUILTIN: &[(&str, &str)] = &[
+    ("de", include_str!("../locales/de.json")),
+    ("ru", include_str!("../locales/ru.json")),
+];
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum Lang {
