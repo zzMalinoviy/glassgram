@@ -2,10 +2,10 @@
   "@name": "Русский",
   "@about": "Русская локализация Project Glass. Пустые строки показываются на английском; перевод постепенно дополняется.",
   "{n} unread messages": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} непрочитанное сообщение",
+    "few": "{n} непрочитанных сообщения",
+    "many": "{n} непрочитанных сообщений",
+    "other": "{n} непрочитанных сообщений"
   },
   "marked as unread": "",
   "Last message: {text}": "",
@@ -238,10 +238,10 @@
   "Reads only": "",
   "Sure?": "",
   "{n} clicks": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} нажатие",
+    "few": "{n} нажатия",
+    "many": "{n} нажатий",
+    "other": "{n} нажатий"
   },
   "Only letters, digits and underscores": "",
   "At most 32 characters": "",
@@ -255,25 +255,25 @@
   "Contacts": "Контакты",
   "Non-Contacts": "",
   "{n} chats excluded": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "Исключён {n} чат",
+    "few": "Исключено {n} чата",
+    "many": "Исключено {n} чатов",
+    "other": "Исключено {n} чатов"
   },
   "{n} chats selected": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "Выбран {n} чат",
+    "few": "Выбрано {n} чата",
+    "many": "Выбрано {n} чатов",
+    "other": "Выбрано {n} чатов"
   },
   "Set up shortcuts with rich text to respond to messages faster. In a private chat, type / and the shortcut's name to send it.": "",
   "New shortcut name": "",
   "No quick replies yet.": "",
   "{n} messages": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} сообщение",
+    "few": "{n} сообщения",
+    "many": "{n} сообщений",
+    "other": "{n} сообщений"
   },
   "No messages yet. Add the first one below.": "",
   "New message…": "",
@@ -646,16 +646,16 @@
   "Saved Messages": "Избранное",
   "{n} members, {o} online": "",
   "{n} members": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} участник",
+    "few": "{n} участника",
+    "many": "{n} участников",
+    "other": "{n} участников"
   },
   "{n} subscribers": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} подписчик",
+    "few": "{n} подписчика",
+    "many": "{n} подписчиков",
+    "other": "{n} подписчиков"
   },
   "Bio": "",
   "Username · also {also}": "",
@@ -726,10 +726,10 @@
   "Instant View": "",
   "Open in browser": "",
   "{n} views": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} просмотр",
+    "few": "{n} просмотра",
+    "many": "{n} просмотров",
+    "other": "{n} просмотров"
   },
   "Related articles": "",
   "Edit link": "",
@@ -897,16 +897,16 @@
   "Volume": "",
   "Profile music": "",
   "{n} tracks": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} трек",
+    "few": "{n} трека",
+    "many": "{n} треков",
+    "other": "{n} треков"
   },
   "Music · {n} tracks": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "Музыка · {n} трек",
+    "few": "Музыка · {n} трека",
+    "many": "Музыка · {n} треков",
+    "other": "Музыка · {n} треков"
   },
   "Reply to your message": "",
   "Default": "",
@@ -957,10 +957,10 @@
   "On": "",
   "{status}, {n} exceptions": "",
   "{n} exceptions": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} исключение",
+    "few": "{n} исключения",
+    "many": "{n} исключений",
+    "other": "{n} исключений"
   },
   "Remove exception: {}": "",
   "Remove exception": "",
@@ -968,16 +968,16 @@
   "Could not prepare the file: {e}": "",
   "Removed from the queue; if it was already sending, it may still appear": "",
   "{n} emoji": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} эмодзи",
+    "few": "{n} эмодзи",
+    "many": "{n} эмодзи",
+    "other": "{n} эмодзи"
   },
   "{n} stickers": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} стикер",
+    "few": "{n} стикера",
+    "many": "{n} стикеров",
+    "other": "{n} стикеров"
   },
   "Create a new sticker set": "",
   "Your sets": "",
@@ -1112,10 +1112,10 @@
   "Vote": "Проголосовать",
   "No votes yet": "",
   "{n} votes": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} голос",
+    "few": "{n} голоса",
+    "many": "{n} голосов",
+    "other": "{n} голосов"
   },
   " · closed": "",
   "results when it ends": "",
@@ -1178,10 +1178,10 @@
   "Story {n}": "",
   "Who viewed": "",
   "{n} reactions": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} реакция",
+    "few": "{n} реакции",
+    "many": "{n} реакций",
+    "other": "{n} реакций"
   },
   "No views yet": "",
   "The profile is still loading": "",
@@ -1258,10 +1258,10 @@
   "Send {n} files": "",
   "Could not create the archive: {e}": "",
   "{n} files": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} файл",
+    "few": "{n} файла",
+    "many": "{n} файлов",
+    "other": "{n} файлов"
   },
   "Send as one archive": "",
   "Compress images": "",
@@ -1449,10 +1449,10 @@
   "Post": "",
   "{} views": "",
   "{n} shares": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} пересылка",
+    "few": "{n} пересылки",
+    "many": "{n} пересылок",
+    "other": "{n} пересылок"
   },
   "Remove from Favourites": "",
   "Emoji": "Эмодзи",
@@ -1524,10 +1524,10 @@
   "Close friends": "",
   "No one selected": "",
   "{n} people selected": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "Выбран {n} человек",
+    "few": "Выбрано {n} человека",
+    "many": "Выбрано {n} человек",
+    "other": "Выбрано {n} человек"
   },
   "Choose…": "",
   "Allow screenshots and forwarding": "",
@@ -1827,16 +1827,16 @@
   "Incoming call": "",
   "Incoming video call": "",
   "{n} seconds": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} секунда",
+    "few": "{n} секунды",
+    "many": "{n} секунд",
+    "other": "{n} секунд"
   },
   "{n} minutes": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} минута",
+    "few": "{n} минуты",
+    "many": "{n} минут",
+    "other": "{n} минут"
   },
   "Calls: {e}": "",
   "Could not delete: {e}": "",
@@ -1920,10 +1920,10 @@
   },
   "Prize": "",
   "{n} winners": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} победитель",
+    "few": "{n} победителя",
+    "many": "{n} победителей",
+    "other": "{n} победителей"
   },
   "Also: {extra}": "",
   "Among subscribers of {n} channels": {
@@ -1937,16 +1937,16 @@
   "Winners will be chosen on {}": "",
   "Giveaway": "",
   "{n} winners selected": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "Выбран {n} победитель",
+    "few": "Выбрано {n} победителя",
+    "many": "Выбрано {n} победителей",
+    "other": "Выбрано {n} победителей"
   },
   "{n} prizes unclaimed": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "Не получен {n} приз",
+    "few": "Не получено {n} приза",
+    "many": "Не получено {n} призов",
+    "other": "Не получено {n} призов"
   },
   "The giveaway was cancelled and refunded": "",
   "Giveaway results": "",
@@ -2167,28 +2167,28 @@
     "many": ""
   },
   "{n} deletions": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} удаление",
+    "few": "{n} удаления",
+    "many": "{n} удалений",
+    "other": "{n} удалений"
   },
   "{n} kicks": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} исключение",
+    "few": "{n} исключения",
+    "many": "{n} исключений",
+    "other": "{n} исключений"
   },
   "{n} restrictions": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} ограничение",
+    "few": "{n} ограничения",
+    "many": "{n} ограничений",
+    "other": "{n} ограничений"
   },
   "{n} invitations": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} приглашение",
+    "few": "{n} приглашения",
+    "many": "{n} приглашений",
+    "other": "{n} приглашений"
   },
   "Viewing members": "",
   "Posting members": "",
@@ -2229,10 +2229,10 @@
   "Last name": "",
   "Personal information": "",
   "{n} contacts": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} контакт",
+    "few": "{n} контакта",
+    "many": "{n} контактов",
+    "other": "{n} контактов"
   },
   "Device": "",
   "Application": "",
@@ -2241,10 +2241,10 @@
   "Last active": "",
   "Created": "",
   "{n} sessions": {
-    "one": "",
-    "other": "",
-    "few": "",
-    "many": ""
+    "one": "{n} сеанс",
+    "few": "{n} сеанса",
+    "many": "{n} сеансов",
+    "other": "{n} сеансов"
   },
   "Website": "",
   "Browser": "",
